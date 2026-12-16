@@ -35,6 +35,7 @@
 |---|---|---|
 | **5 条核心心法** | `内功心法/02-驭AI/P05-补齐AI的五种默认.md` | `AGENTS.md` 规则、各 Skill 的原则段；原 README「核心心法」已并入判断层 |
 | **判断原则**（10 条 P01–P10） | `内功心法/01-立心/`、`02-驭AI/`、`03-成事/` 各 `Pxx` 文件 | `内功心法/00-总纲.md`、`内功心法/manifest.json`、README「遇到新情况翻哪条」 |
+| **判断原则大白话手册** | 派生、只读：`内功心法/大白话手册.md` | 真源是各 `Pxx`；不作为 AI 规则、不进 manifest |
 | **项目状态判断**（状态 0-4） | README「四道门禁与项目状态」 | `templates/接手项目第一天操作清单.md` |
 | **四道门禁的过门标准 / 验收清单** | `templates/门禁卡-*.md` | README「四道门禁与项目状态」概览、`templates/PROJECT_STATUS.md` 验收清单 |
 | **PROJECT_STATUS 的结构与维护** | `templates/PROJECT_STATUS.md` | README「12 个模板速查」原说明已移除，以模板本身为准 |
