@@ -1,0 +1,126 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-16",
+  "description": "内功心法 · 第一性原理层能力清单。工具与智能体只读本文件即可发现全部原则、触发条件与验收证据，无需解析 Markdown。",
+  "entry": "README.md",
+  "summary": "00-总纲.md",
+  "lifecycle": "生命周期.md",
+  "source_map": "附录A-来源映射.md",
+  "layers": [
+    { "id": "立心", "range": "P01-P04", "question": "什么算做成、谁负责、该不该做", "stability": "最高" },
+    { "id": "驭AI", "range": "P05-P07", "question": "AI 有哪些默认缺陷、怎么补", "stability": "高" },
+    { "id": "成事", "range": "P08-P10", "question": "怎么长期正确、越做越好", "stability": "中" }
+  ],
+  "principles": [
+    {
+      "id": "P01",
+      "layer": "立心",
+      "path": "01-立心/P01-完成由证据定义.md",
+      "title": "完成由证据定义，不由感觉定义",
+      "stable": true,
+      "trigger": ["写 PRD 或验收标准", "准备宣布完成", "评审与验收", "判断效益是否真实"],
+      "evidence": ["完成标准带数据集或可复跑命令", "验收单有实际结果", "成功标准落在被使用层"],
+      "source_ids": ["G-K03", "G-K04", "G-K12", "M1-K2", "M1-K5", "M5-K1"]
+    },
+    {
+      "id": "P02",
+      "layer": "立心",
+      "path": "01-立心/P02-责任终点是人.md",
+      "title": "责任的终点永远是人",
+      "stable": true,
+      "trigger": ["设计权限或自主级别", "涉及金额、对外发送、生产写入", "验收签字与审计", "人退出流程环节"],
+      "evidence": ["不可逆动作有人拦、有人签", "RACI 每项一个 A", "action 级审计记录", "急停演练记录"],
+      "source_ids": ["G-K06", "G-K07", "G-K08", "G-K11", "M3-K2", "M3-K12", "M6-K7"]
+    },
+    {
+      "id": "P03",
+      "layer": "立心",
+      "path": "01-立心/P03-复杂必须付费.md",
+      "title": "复杂必须拿收益付费",
+      "stable": true,
+      "trigger": ["设计工作流或选架构", "想引入多 Agent", "评审方案", "准备增加一层复杂度"],
+      "evidence": ["写明为何不用更简单方案", "多 Agent 有单 Agent 基线对比", "每层复杂度有可测量收益"],
+      "source_ids": ["M2-K1", "M2-K2", "M2-K3", "M5-K8", "M6-K6"]
+    },
+    {
+      "id": "P04",
+      "layer": "立心",
+      "path": "01-立心/P04-先问人怎么凑合.md",
+      "title": "先问人现在怎么凑合，再问 AI 能不能做",
+      "stable": true,
+      "trigger": ["立项前", "需求模糊", "收到用户反馈", "判断值不值得做"],
+      "evidence": ["现场观察记录", "频次与耗时基线", "被砍需求清单及理由"],
+      "source_ids": ["G-K01", "M1-K1", "M1-K6", "M4-K4", "M6-K9"]
+    },
+    {
+      "id": "P05",
+      "layer": "驭AI",
+      "path": "02-驭AI/P05-补齐AI的五种默认.md",
+      "title": "补齐 AI 的五种默认",
+      "stable": true,
+      "trigger": ["任何与 AI 协作的任务", "写 prompt", "设计 agent 循环", "会话切换或模型更换"],
+      "evidence": ["真源文档存在且被引用", "运行态状态独立保存", "trace 里有停止原因"],
+      "source_ids": ["Vibe-记忆", "Vibe-动手", "Vibe-讨好", "Vibe-结论", "Vibe-前进", "M3-K8"]
+    },
+    {
+      "id": "P06",
+      "layer": "驭AI",
+      "path": "02-驭AI/P06-模糊先聊清晰才做.md",
+      "title": "模糊先聊，清晰才做",
+      "stable": true,
+      "trigger": ["新任务或新模块", "需求含糊", "准备写第一行代码前", "合规要求需要前置"],
+      "evidence": ["动手前有任务约定文档", "约定含完成定义与上限", "约定变更走复核"],
+      "source_ids": ["Vibe-模糊先聊", "M1-F2", "M1-F5", "M6-K1"]
+    },
+    {
+      "id": "P07",
+      "layer": "驭AI",
+      "path": "02-驭AI/P07-生成与验证分离.md",
+      "title": "生成与验证必须分离",
+      "stable": true,
+      "trigger": ["宣布完成", "跑评测", "代码审查", "失败复盘", "换模型前"],
+      "evidence": ["评测集冻结并版控", "grader 与人工校准", "验证结果带产物版本", "反馈为工单格式"],
+      "source_ids": ["G-K04", "M2-K4", "M2-K5", "M2-K6", "M2-K7", "M2-K12", "M5-K5"]
+    },
+    {
+      "id": "P08",
+      "layer": "成事",
+      "path": "03-成事/P08-先想错再想对.md",
+      "title": "先想错，再想对",
+      "stable": true,
+      "trigger": ["设计自动化", "上线前", "定阈值", "处理阻塞与重试", "做回滚方案"],
+      "evidence": ["每条意图有失败处理", "拦截位具体到人", "回滚演练记录", "终止状态写入状态文件"],
+      "source_ids": ["G-K05", "G-K06", "M1-K3", "M1-F4", "M3-F4", "M3-F8", "M3-F9"]
+    },
+    {
+      "id": "P09",
+      "layer": "成事",
+      "path": "03-成事/P09-边界用契约固定.md",
+      "title": "边界用契约固定，内部可替换",
+      "stable": true,
+      "trigger": ["设计工具或接口", "集成外部系统", "换模型或框架", "状态管理"],
+      "evidence": ["工具 schema 与权限在服务端", "运行态状态独立于对话", "验证器评估当前产物版本"],
+      "source_ids": ["G-K07", "G-K09", "M2-K8", "M3-K2", "M3-K3", "M3-K10", "M4-K10"]
+    },
+    {
+      "id": "P10",
+      "layer": "成事",
+      "path": "03-成事/P10-交付即循环.md",
+      "title": "交付即循环，经验要回流",
+      "stable": true,
+      "trigger": ["上线后", "收到反馈", "复盘", "季度盘点", "判断是否在重复定制"],
+      "evidence": ["问题回流清单有责任人和截止", "阻断 case 产生回归用例", "反哺记录存在"],
+      "source_ids": ["G-K02", "G-K10", "M4-K1", "M4-K9", "M5-K8", "M6-K10"]
+    }
+  ],
+  "source_libraries": [
+    { "name": "智能体落地知识库", "role": "六模块方法论全景，保留不动" },
+    { "name": "Vibe_Coding", "role": "项目开发执行内核，保留不动" },
+    { "name": "Harness / Loops / Graphs", "role": "执行层洞见来源" }
+  ],
+  "usage": {
+    "discover": "读 principles[].trigger 匹配当前任务，加载对应 path",
+    "verify": "读 principles[].evidence 作为完成证据清单",
+    "recombine": "按 id 引用，不复制正文；id 是唯一稳定锚点"
+  }
+}

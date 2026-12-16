@@ -1,0 +1,193 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-16",
+  "description": "Vibe Coding 知识库能力清单。工具与智能体只读本文件即可发现全部能力，无需解析 Markdown。",
+  "core": {
+    "entry": "README.md",
+    "index": "INDEX.md",
+    "governance": "AGENTS.md",
+    "style": "STYLE.md",
+    "manifest": "manifest.json"
+  },
+  "principles": {
+    "manifest": "内功心法/manifest.json",
+    "summary": "内功心法/00-总纲.md",
+    "scenario_index": "README.md（四、遇到新情况翻哪条判断原则）",
+    "role": "判断层：执行层门禁与 skill 背后的判断依据"
+  },
+  "project_states": [
+    { "id": 0, "name": "纯想法", "trait": "没代码没文档", "start": "立项门" },
+    { "id": 1, "name": "烂尾", "trait": "有代码跑不起来", "start": "先恢复稳定版再定位" },
+    { "id": 2, "name": "半成品", "trait": "能跑但残缺", "start": "补齐缺失模块与文档" },
+    { "id": 3, "name": "黑盒", "trait": "能跑但没文档", "start": "让 AI 反推真源文档" },
+    { "id": 4, "name": "健康", "trait": "能跑且有文档", "start": "按门禁继续迭代" }
+  ],
+  "gates": [
+    {
+      "id": "intake",
+      "name": "立项门",
+      "path": "templates/门禁卡-立项门.md",
+      "standard": "需求有真实证据、PRD 和范围清楚、技术方案唯一、架构设计有了、AI 有规矩了"
+    },
+    {
+      "id": "architecture",
+      "name": "架构门",
+      "path": "templates/门禁卡-架构门.md",
+      "standard": "设计规范、接口清单、数据库规则有了，四条线跑通，前后端联调通过"
+    },
+    {
+      "id": "business",
+      "name": "业务门",
+      "path": "templates/门禁卡-业务门.md",
+      "standard": "功能做完，自动化测试和 E2E 覆盖核心路径，安全审查通过"
+    },
+    {
+      "id": "launch",
+      "name": "上线门",
+      "path": "templates/门禁卡-上线门.md",
+      "standard": "生产冒烟通过、监控和回滚就绪、合规与统计到位、指标开始记录、Skill 反哺完成"
+    }
+  ],
+  "skills": [
+    {
+      "id": "api-design",
+      "path": "skills/api-design.md",
+      "category": "后端与接口",
+      "trigger": ["准备设计接口，前后端需要约定字段", "接口数量变多，需要统一响应与错误码", "前后端联调出现字段对不上"],
+      "evidence": ["接口清单文档（路径、方法、权限、入参、出参）", "统一响应格式与错误码表", "分页上限与幂等规则说明"]
+    },
+    {
+      "id": "backend-architecture-acceptance",
+      "path": "skills/backend-architecture-acceptance.md",
+      "category": "后端验收",
+      "trigger": ["AI 报告后端骨架已搭好", "准备开始写业务代码前", "用户问这套架构能不能用、稳不稳"],
+      "evidence": ["分层结构与目录责任说明", "服务启动与健康检查记录", "五项验收表（规则来源、对应文件、验证方式、实际结果、是否通过）"]
+    },
+    {
+      "id": "backend-security-review",
+      "path": "skills/backend-security-review.md",
+      "category": "后端安全",
+      "trigger": ["开始写业务接口，涉及登录、支付、订单、权限", "上线前最后一次安全检查", "用户说检查安全、有没有漏洞、接口安全吗"],
+      "evidence": ["风险与规则逐项对照表", "处理位置与验证证据", "接口安全验收测试结果"]
+    },
+    {
+      "id": "brainstorming",
+      "path": "skills/brainstorming.md",
+      "category": "需求与设计",
+      "trigger": ["用户说想做一个 XX、有个想法、帮我做个项目", "产品方向模糊，准备开始新项目或新模块"],
+      "evidence": ["立项文档", "待确认问题清单", "MVP 边界与核心业务对象梳理"]
+    },
+    {
+      "id": "browser-verification",
+      "path": "skills/browser-verification.md",
+      "category": "前端验收",
+      "trigger": ["前端页面、交互、路由改动后", "用户说打开看看效果、验证一下前端", "涉及响应式或跨端单位问题"],
+      "evidence": ["页面加载与控制台无报错记录", "桌面、平板、手机三种视口截图", "交互反馈记录与验收报告"]
+    },
+    {
+      "id": "database-design",
+      "path": "skills/database-design.md",
+      "category": "数据库",
+      "trigger": ["用户说帮我设计数据库、建几张表", "前端骨架跑通，准备进入数据库阶段", "已有表结构需要重新梳理"],
+      "evidence": ["数据库设计文档（业务对象、关系、范式、字段规范）", "建表语句", "索引、事务、迁移、备份的运行期规则说明"]
+    },
+    {
+      "id": "deployment-and-ops",
+      "path": "skills/deployment-and-ops.md",
+      "category": "上线与运维",
+      "trigger": ["准备上线，选择托管平台或自有服务器", "配置域名、HTTPS、日志、监控和回滚", "排查线上问题"],
+      "evidence": ["上线检查清单逐项结果", "冒烟测试记录", "监控告警配置与回滚演练记录"]
+    },
+    {
+      "id": "frontend-security-review",
+      "path": "skills/frontend-security-review.md",
+      "category": "前端安全",
+      "trigger": ["纯前端或小程序项目走到业务门安全审查", "前后端分离项目的前端部分安全收尾", "用户说检查前端安全、有没有 XSS"],
+      "evidence": ["XSS 与 CSRF 检查结果", "敏感信息与依赖审计记录", "前端验收测试证据"]
+    },
+    {
+      "id": "product-validation",
+      "path": "skills/product-validation.md",
+      "category": "需求与验证",
+      "trigger": ["想法聊过一轮，准备判断值不值得做", "需要写立项文档或 PRD", "用户说这个想法值不值得做、需求靠谱吗"],
+      "evidence": ["真实用户证据与假设区分清单", "PRD 五段结构文档", "Out-of-Scope 列表"]
+    },
+    {
+      "id": "project-breakdown",
+      "path": "skills/project-breakdown.md",
+      "category": "需求与设计",
+      "trigger": ["立项文档生成后、进入开发前", "用户说帮我分解功能、先做哪些功能", "项目范围太大，不知道从哪下手"],
+      "evidence": ["功能清单文档（角色、业务流程、模块三维度）", "复杂功能单独文档与清单索引", "按优先级排出的有序开发阶段"]
+    },
+    {
+      "id": "requesting-code-review",
+      "path": "skills/requesting-code-review.md",
+      "category": "代码审查",
+      "trigger": ["功能或模块完成，准备合并或提交前", "上线前最后一次审查", "用户说帮我审一下代码、看看有没有问题"],
+      "evidence": ["审查范围说明", "三级分级问题清单（严重、风险、建议）", "整改清单与改后回归确认"]
+    },
+    {
+      "id": "seo-analytics-compliance",
+      "path": "skills/seo-analytics-compliance.md",
+      "category": "上线后运营",
+      "trigger": ["对外站点上线前", "用户说怎么被搜索到、分享没有图、要不要隐私政策", "需要接入访问统计"],
+      "evidence": ["页面 title、description 与 sitemap、robots 配置", "Open Graph 分享卡片检查结果", "统计接入与合规页面清单"]
+    },
+    {
+      "id": "systematic-debugging",
+      "path": "skills/systematic-debugging.md",
+      "category": "调试",
+      "trigger": ["用户报告 bug、报错、行为异常", "改了一个地方导致另一个地方出错", "用户说帮我修一下、这里有问题、跑不起来"],
+      "evidence": ["最小复现步骤", "证据收集与假设逐个验证记录", "根因定位到具体行或层", "修复方案与影响范围说明"]
+    },
+    {
+      "id": "testing-strategy",
+      "path": "skills/testing-strategy.md",
+      "category": "测试",
+      "trigger": ["业务模块或功能开发完成，准备验收前", "过业务门前", "宣布完成前需要跑测试"],
+      "evidence": ["功能三类用例测试结果", "回归自动化脚本与 CI 执行记录", "不稳定测试处理说明"]
+    },
+    {
+      "id": "ui-design-system",
+      "path": "skills/ui-design-system.md",
+      "category": "界面与交互",
+      "trigger": ["准备搭前端骨架", "用户说页面不好看、帮我定个风格、统一颜色和间距", "多个页面风格不一致"],
+      "evidence": ["风格方向说明", "设计 token 表", "组件库与响应式断点定义", "页面状态清单"]
+    },
+    {
+      "id": "user-feedback-iteration",
+      "path": "skills/user-feedback-iteration.md",
+      "category": "上线后运营",
+      "trigger": ["项目上线后进入运营阶段", "用户说接下来优化什么、用户反馈怎么处理", "需要判断下个版本做什么"],
+      "evidence": ["反馈归类清单", "RICE 排序表", "假设与验证方式", "30 天迭代计划"]
+    },
+    {
+      "id": "verification-before-completion",
+      "path": "skills/verification-before-completion.md",
+      "category": "验收",
+      "trigger": ["AI 准备说已完成、做好了、可以了", "用户问做完了吗、能用了吗", "任何阶段、功能、修复准备收尾"],
+      "evidence": ["七类验收项逐项证据表（功能、规则、安全、数据、接口、日志、临时代码清理）", "未通过项的补救步骤", "没有证据的项按未验收处理"]
+    },
+    {
+      "id": "writing-plans",
+      "path": "skills/writing-plans.md",
+      "category": "开发计划",
+      "trigger": ["立项文档完成后、进入开发前", "用户说帮我写开发计划、接下来怎么做", "一个新模块准备开始前"],
+      "evidence": ["开发计划文档（里程碑、任务分解、依赖排序）", "P0、P1、P2 优先级", "可检查的验收标准与阶段范围边界"]
+    }
+  ],
+  "templates": [
+    { "path": "templates/PROJECT_STATUS.md", "purpose": "项目状态追踪", "copy_to_project": true },
+    { "path": "templates/门禁卡-立项门.md", "purpose": "立项门操作清单", "copy_to_project": false },
+    { "path": "templates/门禁卡-架构门.md", "purpose": "架构门操作清单", "copy_to_project": false },
+    { "path": "templates/门禁卡-业务门.md", "purpose": "业务门操作清单", "copy_to_project": false },
+    { "path": "templates/门禁卡-上线门.md", "purpose": "上线门操作清单", "copy_to_project": false },
+    { "path": "templates/立项文档PRD模板.md", "purpose": "需求验证与 PRD", "copy_to_project": false },
+    { "path": "templates/API接口清单模板.md", "purpose": "接口清单", "copy_to_project": false },
+    { "path": "templates/上线检查清单.md", "purpose": "上线逐项检查", "copy_to_project": false },
+    { "path": "templates/上线后30天迭代计划.md", "purpose": "上线后反馈与迭代", "copy_to_project": false },
+    { "path": "templates/项目复盘模板.md", "purpose": "项目复盘与反哺依据", "copy_to_project": false },
+    { "path": "templates/模块清单模板.md", "purpose": "业务门期间模块跟踪", "copy_to_project": false },
+    { "path": "templates/接手项目第一天操作清单.md", "purpose": "接手项目检查清单", "copy_to_project": false }
+  ]
+}
