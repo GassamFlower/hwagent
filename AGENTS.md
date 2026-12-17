@@ -47,6 +47,9 @@
 
 | 我现在要… | 翻哪一份 | 具体文件 |
 |---|---|---|
+| 让 AI 按统一协议推进项目 | `SKILL.md` + `references/` | SKILL 是单一顶层 owner；`references/routes-index.md` 选 route，其余 owner 按 lens 加载 |
+| 校验结构/索引是否完整 | `scripts/` | `python scripts/validate_manifest.py`、`python scripts/validate_structure.py` |
+| 接入新的 AI 宿主 | `adapters/` | `README.md` 登记，单点挂载不复制内核 |
 | 判断项目处于什么状态（0-4） | `README.md` | 「项目状态速查」 |
 | 查四道门禁的过门标准 | `README.md` | 「四道门禁」 |
 | 过某道门禁 / 验收清单核对 | `templates/` | 门禁卡-立项门 / 架构门 / 业务门 / 上线门 |
