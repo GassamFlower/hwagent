@@ -21,11 +21,11 @@
 | `AGENTS.md` | agent 行为与沟通规则 | 复制到业务项目做宪法底稿时 |
 | `STYLE.md` | 语言与输出风格 | 需要拟人化对话时按需加载 |
 | `manifest.json` | 能力索引：入口/owner/脚本/适配/skills/门禁/模板 | 工具发现能力、校验脚本读取时 |
-| `references/` | 7 份单一 owner 文档：路由/分级/风险/证据/真源/门禁/执行 | AI 按 route 与 lens 按需加载 |
+| `references/` | 8 份单一 owner 文档：路由/分级/风险/证据/真源/门禁/执行/skill 生命周期 | AI 按 route 与 lens 按需加载 |
 | `scripts/` | 2 个校验脚本（python 驱动，fast-fail） | 结构/索引变更后验证 |
 | `adapters/` | 宿主适配层（通用/Codex/Claude Code） | 接入新宿主时 |
 | `skills/` | 18 个 Skill 方法论（给 AI 的规则），入口 `skills/README.md` | 项目启动时导入到项目 |
-| `templates/` | 4 张门禁卡 + PROJECT_STATUS + 11 份模板/清单 | 建工作台、过门禁时 |
+| `templates/` | 4 张门禁卡 + PROJECT_STATUS + 12 份模板/清单 | 建工作台、过门禁时 |
 | `内功心法/` | 判断层：10 条第一性原理 P01–P10 + 自带 manifest | 门禁卡和 skill 没覆盖的新判断 |
 
 执行层与判断层之外的内容未随骨架迁移；原 Vibe_Coding 的已移除资产清单见其 README 与 Git 历史，本骨架不维护。
@@ -48,6 +48,7 @@
 | **门禁推进协议**（标准在门禁卡） | `references/gate-protocol.md`；过门标准在 `templates/门禁卡-*.md` | `README.md` 门禁速查、`templates/PROJECT_STATUS.md` |
 | **实现执行核心** | `references/execution-core.md` | `skills/*.md`（方法论正文）、`references/task-depth.md` |
 | **能力索引与结构校验** | `manifest.json`、`scripts/validate_manifest.py`、`scripts/validate_structure.py` | 各入口与适配层的登记 |
+| **skill 元数据与复验淘汰**（verified_at / model_baseline / lifecycle） | `references/skill-lifecycle.md` | 18 个 `skills/*.md` frontmatter、`templates/Skill复验对照表.md`、`scripts/validate_structure.py` |
 | **5 条核心心法** | `内功心法/02-驭AI/P05-补齐AI的五种默认.md` | `AGENTS.md` 规则、各 Skill 的原则段；原 README「核心心法」已并入判断层 |
 | **判断原则**（10 条 P01–P10） | `内功心法/01-立心/`、`02-驭AI/`、`03-成事/` 各 `Pxx` 文件 | `内功心法/00-总纲.md`、`内功心法/manifest.json`、README「遇到新情况翻哪条」 |
 | **判断原则大白话手册** | 派生、只读：`内功心法/大白话手册.md` | 真源是各 `Pxx`；不作为 AI 规则、不进 manifest |
@@ -76,7 +77,7 @@
 |---|---|---|
 | 顶层入口 | **1 个**：`SKILL.md` | 单一 owner；adapter 只挂载不复制协议 |
 | 使用指南 | **1 份**：`USAGE.md` | 三轴用法；同步 `INDEX.md` 与 `manifest.json` 的 `core.usage` |
-| owner 文档数量 | **7 份** | 以 `references/` 实际文件为准；同步 `INDEX.md` 注册表与 `manifest.json` |
+| owner 文档数量 | **8 份** | 以 `references/` 实际文件为准；同步 `INDEX.md` 注册表与 `manifest.json` |
 | 校验脚本数量 | **2 个** | 以 `scripts/` 实际文件为准；命令写在 `manifest.json` |
 | 宿主适配数量 | **3 份**（通用 + Codex + Claude Code） | 以 `adapters/` 实际文件为准；新宿主先登记再接入 |
 | Skill 数量 | **18 个** | 以 `skills/` 实际文件为准；新增或退役时同步 `skills/README.md` 与顶层 `manifest.json` |

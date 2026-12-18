@@ -1,6 +1,9 @@
 ---
 name: frontend-security-review
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 前端安全
 description: 纯前端、小程序与前后端分离项目的前端安全审查规则。覆盖 XSS（框架转义、白名单过滤、跳转参数协议校验）、CSRF（令牌与 SameSite）、敏感信息与明文传输、依赖与构建安全、前端验收测试证据。当用户说检查一下前端安全、有没有 XSS，或纯前端项目走到业务门安全审查阶段时使用。
 trigger:

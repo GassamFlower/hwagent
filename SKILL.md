@@ -33,6 +33,7 @@ description: "Use when the user wants AI to advance a software or digital projec
 - 审计、安全、代码检查 → 安全审查 / 代码审查
 - 验证、准备宣布完成 → 验证与完成
 - 部署、发布、回滚 → 发布上线
+- 模型升级、skill 过期、现场提示词更优 → Skill 复验与淘汰
 
 精确映射见 `references/routes-index.md`（唯一 owner）。
 
@@ -83,6 +84,7 @@ description: "Use when the user wants AI to advance a software or digital projec
 - route → 资产映射：`references/routes-index.md`（唯一 owner）
 - 门禁标准：`templates/门禁卡-*.md`（唯一 owner）
 - skill 方法论正文：`skills/*.md`（唯一 owner）
+- skill 元数据与复验淘汰：`references/skill-lifecycle.md`（唯一 owner）
 - 判断依据：`内功心法/P01`–`P10`（唯一 owner）
 - 机器索引：`manifest.json`（资产清单，非路由真源）
 

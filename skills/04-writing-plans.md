@@ -1,6 +1,9 @@
 ---
 name: writing-plans
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 开发计划
 description: 立项文档完成后、进入开发前的开发计划编写规则。覆盖回读立项文档与真源、按可独立验收的里程碑划分阶段、任务分解与依赖排序、P0/P1/P2 优先级、可检查的验收标准、本阶段范围边界、计划文档与下一阶段任务清单输出。当用户说帮我写开发计划、接下来怎么做、分解一下任务，或一个新模块准备开始前使用。
 trigger:

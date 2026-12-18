@@ -1,6 +1,9 @@
 ---
 name: backend-security-review
 version: 2.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 后端安全
 description: 业务接口开发与上线门前的后端安全审查规则。覆盖配置文件与密钥隔离、日志脱敏、依赖漏洞巡检、数据库权限管控、请求层五道关卡（输入校验、认证、授权、限流、错误信息）、认证与密钥生命周期、跨域与角色权限、生产错误信息处理与接口验收测试证据。当用户说检查安全、有没有漏洞、这个接口安全吗，或上线前最后一次安全检查时使用。
 trigger:

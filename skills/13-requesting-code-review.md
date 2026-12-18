@@ -1,6 +1,9 @@
 ---
 name: requesting-code-review
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 代码审查
 description: 功能或模块完成、提交合并之前的代码审查规则。覆盖审查范围界定、结构分层与重复实现、规则与宪法符合度、安全（越权、注入、密码存储）、数据（表结构变更、范式、索引与软删除）、可维护性与临时代码残留、按严重与风险与建议三级分级、整改清单与改后回归确认。当用户说帮我审一下代码、看看有没有问题、检查一下风险，或上线前最后一次审查时使用。
 trigger:

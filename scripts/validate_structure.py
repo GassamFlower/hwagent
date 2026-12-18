@@ -1,4 +1,4 @@
-"""校验产品化重构后的结构完整：顶层入口、owner 文档、脚本、适配层、路由链接闭合。
+"""校验产品化重构后的结构完整：顶层入口、owner 文档、脚本、适配层、路由链接闭合、skill 元数据。
 
 fast-fail：发现第一个问题就地报错并以非 0 退出，不捕获、不 fallback。
 运行：python scripts/validate_structure.py
@@ -23,6 +23,8 @@ REQUIRED = [
     "references/truth-resolution.md",
     "references/gate-protocol.md",
     "references/execution-core.md",
+    "references/skill-lifecycle.md",
+    "templates/Skill复验对照表.md",
     "scripts/validate_manifest.py",
     "scripts/validate_structure.py",
     "adapters/README.md",
@@ -58,6 +60,15 @@ def main():
         require("name: hwagent" in text, "SKILL.md frontmatter 缺少 name: hwagent")
         require("description:" in text, "SKILL.md frontmatter 缺少 description")
         require("references/routes-index.md" in text, "SKILL.md 未指向路由唯一 owner")
+
+    skills_dir = ROOT / "skills"
+    if skills_dir.is_dir():
+        for skill_path in sorted(skills_dir.glob("*.md")):
+            if skill_path.name == "README.md":
+                continue
+            text = skill_path.read_text(encoding="utf-8")
+            for field in ("verified_at:", "model_baseline:", "lifecycle:"):
+                require(field in text, f"{skill_path.name} frontmatter 缺少 {field}（口径见 references/skill-lifecycle.md）")
 
     routes = ROOT / "references" / "routes-index.md"
     if routes.is_file():

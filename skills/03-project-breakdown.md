@@ -1,6 +1,9 @@
 ---
 name: project-breakdown
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 需求与设计
 description: 立项文档生成后、进入开发前的功能清单与阶段计划方法。覆盖按角色、业务流程、模块三个维度分解功能、复杂功能（订单流转、支付退款、权限系统）单独建文档并在清单留索引、按优先级排成有序开发阶段、文档引用链建立。当用户说帮我分解一下功能、先做哪些功能、项目范围太大不知从哪里开始时使用。
 trigger:

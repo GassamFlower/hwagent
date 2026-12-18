@@ -1,6 +1,9 @@
 ---
 name: api-design
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 后端与接口
 description: 后端骨架与前后端联调阶段的接口设计规则。覆盖资源命名、嵌套与扁平、分页、筛选排序、统一响应、错误码、输入校验、幂等、批量操作、文件上传和实时更新。当用户准备设计接口、接口越来越多、联调返工时使用。
 trigger:

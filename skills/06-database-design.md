@@ -1,6 +1,9 @@
 ---
 name: database-design
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 数据库
 description: 前端骨架跑通后的数据库设计规则。覆盖从前端页面反推数据字段、业务对象与关系确认、三大范式与字段规范、先出设计文件再建表，以及运行期的索引、事务、迁移、连接池、数据隔离和备份。当用户说帮我设计数据库、建几张表、这个功能需要什么表，或已有表结构需要重新整理时使用。
 trigger:

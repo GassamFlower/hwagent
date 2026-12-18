@@ -56,7 +56,7 @@ def main():
 
     expected_routes = {"routes-index.md", "task-depth.md", "risk-and-guardrails.md",
                        "evidence-ledger.md", "truth-resolution.md", "gate-protocol.md",
-                       "execution-core.md"}
+                       "execution-core.md", "skill-lifecycle.md"}
     registered = {Path(r["path"]).name for r in data["references"]}
     require(registered == expected_routes, f"references 登记集合不符：{sorted(registered)}")
 

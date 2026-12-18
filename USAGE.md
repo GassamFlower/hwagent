@@ -68,10 +68,11 @@
 
 ---
 
-## 全程固定的三件事
+## 全程固定的四件事
 
 - **动手前**：`references/routes-index.md` 选 route，只加载证据支撑的 lens，不按名词出现就加载。
 - **宣布完成前**：`references/evidence-ledger.md` 定证据等级，做 fresh verification，无证据标未验证。
 - **改规则后**：`references/truth-resolution.md` 判真源，改真源再同步派生，最后跑校验脚本。
+- **模型换代后**：按 `references/skill-lifecycle.md` 跑 golden task 对照，只保留带来可测收益的 skill；内核不追新。
 
 > 一句话：**状态定起点，形态定控制点，平台定入口；收尾靠证据和真源。**

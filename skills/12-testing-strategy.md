@@ -1,6 +1,9 @@
 ---
 name: testing-strategy
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 测试
 description: 业务模块完成后、宣布完成前的测试六步法。覆盖手动闭环、功能三类用例、回归自动化、假测试陷阱、安全攻防、防过度测试。当用户完成一个模块/功能需要测试，或过业务门前，或宣布完成前需跑测试时使用。
 trigger:

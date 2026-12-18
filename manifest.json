@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "updated": "2026-12-17",
+  "version": "1.2.0",
+  "updated": "2026-12-18",
   "description": "hwagent 产品化运行时能力清单。顶层入口为 SKILL.md；工具与智能体只读本文件即可发现全部能力，无需解析 Markdown。",
   "core": {
     "entry": "README.md",
@@ -23,7 +23,8 @@
     { "path": "references/evidence-ledger.md", "role": "证据等级、fresh verification、台账唯一 owner" },
     { "path": "references/truth-resolution.md", "role": "真源冲突解决与反哺唯一 owner" },
     { "path": "references/gate-protocol.md", "role": "四门禁推进协议唯一 owner（标准在门禁卡）" },
-    { "path": "references/execution-core.md", "role": "实现执行核心唯一 owner" }
+    { "path": "references/execution-core.md", "role": "实现执行核心唯一 owner" },
+    { "path": "references/skill-lifecycle.md", "role": "skill 元数据、复验与淘汰判定唯一 owner" }
   ],
   "scripts": [
     { "path": "scripts/validate_manifest.py", "command": "python scripts/validate_manifest.py", "purpose": "校验 manifest 引用完整、order 唯一、新增 owner 已登记" },
@@ -501,6 +502,11 @@
     {
       "path": "templates/外部技能选型清单.md",
       "purpose": "外部 skill 选型适配层与记录",
+      "copy_to_project": false
+    },
+    {
+      "path": "templates/Skill复验对照表.md",
+      "purpose": "模型升级后 golden task 对照与 skill 去留记录",
       "copy_to_project": false
     }
   ]

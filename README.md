@@ -32,11 +32,11 @@ hwagent/
 ├── AGENTS.md          ← 治理规则（机器默认加载）
 ├── STYLE.md           ← 语言与输出风格（按需加载）
 ├── manifest.json      ← 能力索引（工具只读它发现入口/owner/脚本/适配/skills/门禁/模板）
-├── references/        ← 7 份单一 owner 文档（路由/分级/风险/证据/真源/门禁/执行）
+├── references/        ← 8 份单一 owner 文档（路由/分级/风险/证据/真源/门禁/执行/skill 生命周期）
 ├── scripts/           ← 2 个校验脚本（python 驱动，fast-fail）
 ├── adapters/          ← 宿主适配层（通用/Codex/Claude Code，不复制内核）
 ├── skills/            ← 18 份方法论，给 AI 读
-├── templates/         ← 4 张门禁卡 + 11 份模板（PROJECT_STATUS 复制，其余查看）
+├── templates/         ← 4 张门禁卡 + 12 份模板（PROJECT_STATUS 复制，其余查看）
 └── 内功心法/           ← 判断层：10 条原则 + 自带 manifest
     ├── README.md / 00-总纲.md / 生命周期.md
     ├── 大白话手册.md   ← 只读：给人看的通俗版，不喂给 AI
@@ -87,6 +87,10 @@ hwagent/
 ### 6. 项目后期减负（防堆积）
 
 改动多了以后，用 `templates/项目减负清理清单.md` 收口：先盘点归类（不删）→ 定唯一真源 → 独有信息回填真源 → 列待删清单并确认后删除。拿不准的标“待确认”不动；正式回归测试和有意保留的运行日志不当垃圾清理。临时产物只放项目内固定目录（如 `scratch/`）并加入 `.gitignore`。
+
+### 7. 模型升级后复验 skill（防淘汰）
+
+模型换代后，旧 skill 的步骤可能反而拖累强模型。用 `templates/Skill复验对照表.md` 对每个在用 skill 跑 golden task 对照：同一任务，A 组不加载 skill、B 组加载，同输入同基线，只按「证据完整度或返工次数」的明确差异判定保留 / 可选 / 退役。方法与判定口径的真源是 `references/skill-lifecycle.md`；18 个 skill 的 `verified_at`、`model_baseline`、`lifecycle` 字段只由对照记录更新，不得凭感觉填。内核（判断层、门禁、真源纪律）不动，只淘汰方法层。
 
 ---
 

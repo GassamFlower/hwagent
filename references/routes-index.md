@@ -21,6 +21,7 @@
 | 代码审查 | 在合并、提交或上线前从独立视角检查风险 | audit → audit | 基础：`skills/13-requesting-code-review.md`、`references/evidence-ledger.md` |
 | 发布上线 | 部署、冒烟、监控、回滚、合规、统计与上线后迭代安排 | release → implementation、verification | 基础：`skills/14-deployment-and-ops.md`、`skills/15-seo-analytics-compliance.md`、`templates/上线检查清单.md`、`templates/门禁卡-上线门.md`、`templates/上线后30天迭代计划.md` |
 | 真源整理 | 修复真源根、索引、活跃/过期边界、ownership 与压缩，不把文档当代码真源 | organize → audit、direct_artifact | 基础：`references/truth-resolution.md`、`templates/项目减负清理清单.md`、`INDEX.md` |
+| Skill 复验与淘汰 | 模型换代或现场提示词更优时，用 golden task 对照决定 skill 去留，只替换方法层不动内核 | lifecycle → audit、direct_artifact | 基础：`references/skill-lifecycle.md`、`templates/Skill复验对照表.md`、`skills/README.md` |
 
 ## 条件 lens（按证据加载，不是独立入口）
 

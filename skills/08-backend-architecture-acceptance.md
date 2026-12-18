@@ -1,6 +1,9 @@
 ---
 name: backend-architecture-acceptance
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 后端验收
 description: 后端骨架收尾阶段的架构验收规则。覆盖分层结构与目录责任、服务启动与健康检查、接口清单与统一响应格式、环境可复现（依赖、配置、初始化数据）、验收证据（规则来源、对应文件、验证方式、实际结果、是否通过）。当 AI 报告后端骨架已搭好、用户问这套架构能不能用稳不稳、准备开始写业务代码时使用。
 trigger:

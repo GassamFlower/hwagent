@@ -1,6 +1,9 @@
 ---
 name: deployment-and-ops
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 上线与运维
 description: 上线门的部署与运维规则。覆盖托管平台与自建服务器两条路径、构建、环境变量、生产迁移、域名、DNS、HTTPS、冒烟测试、日志、监控、回滚和成本。当用户准备上线、绑定域名、排查线上问题、制定回滚方案时使用。
 trigger:

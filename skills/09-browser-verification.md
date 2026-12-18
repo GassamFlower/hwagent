@@ -1,6 +1,9 @@
 ---
 name: browser-verification
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 前端验收
 description: 前端页面、交互、路由改动后的浏览器验证规则。覆盖本地服务启动与健康检查、页面加载与控制台报错、设计 token 与主题生效、桌面平板手机响应式、按钮表单加载与删除确认等交互反馈、Web px 与小程序 rpx 的跨端单位差异、同类界面组件复用、截图留证与验收报告输出。当用户说帮我看看页面、打开看看效果、验证一下前端，或前端改动需要确认真实渲染时使用。
 trigger:

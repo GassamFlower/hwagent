@@ -1,6 +1,9 @@
 ---
 name: user-feedback-iteration
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 上线后运营
 description: 上线后的用户反馈收集、排序与迭代方法。覆盖反馈渠道、问题分类、RICE 排序、Mom Test 访谈、北极星指标、假设验证、灰度发布和 30 天迭代节奏。当用户上线后收到反馈、不知道先改什么、需要制定迭代计划时使用。
 trigger:

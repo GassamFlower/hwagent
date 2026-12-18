@@ -1,6 +1,9 @@
 ---
 name: ui-design-system
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 界面与交互
 description: 前端骨架阶段的设计规范方法。覆盖风格方向、设计 token、组件库、响应式、页面状态、可访问性和 AI 生成界面的约束。当用户准备搭前端骨架、页面风格不统一、AI 每个页面一套样式时使用。
 trigger:

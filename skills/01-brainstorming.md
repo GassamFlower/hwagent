@@ -1,6 +1,9 @@
 ---
 name: brainstorming
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 需求与设计
 description: 项目或产品方向尚未清晰时的头脑风暴规则。覆盖角色定位、关键问题追问、盲区排查、同类产品与开源方案参考、MVP 边界划分、核心业务对象与数据流转梳理、立项文档与待确认问题清单输出。当用户说我想做一个 XX、帮我做个项目、我有个想法，或准备开始新项目新模块时使用。
 trigger:

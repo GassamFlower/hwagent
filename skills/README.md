@@ -3,6 +3,7 @@
 > 18 个核心技能，覆盖从立项到上线后运营的全流程。每个技能解决一个具体问题，防止 AI 在特定环节偷懒或犯错。
 >
 > 文件在磁盘里按文件名字母序；推荐阅读顺序见下方「技能使用顺序（按 4 道门禁归位）」。工具可读 `../manifest.json` 的 `skills[].order` / `gate`。
+> 每个 Skill 的 frontmatter 带 `verified_at` / `model_baseline` / `lifecycle` 三个字段；模型换代后按 `../references/skill-lifecycle.md` 跑 golden task 对照更新，未复验的一律填「未复验 / 未标注」，不得凭感觉填日期或版本。
 
 ---
 

@@ -1,6 +1,9 @@
 ---
 name: seo-analytics-compliance
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 上线后运营
 description: 上线后的可发现性、数据统计与合规规则。覆盖 title/description、canonical、sitemap、robots、Open Graph、页面速度、统计工具、隐私政策、用户协议和备案。当用户上线公开站点、需要被搜索到、需要看访问数据或需要合规页面时使用。
 trigger:

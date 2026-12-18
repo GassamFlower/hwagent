@@ -1,6 +1,9 @@
 ---
 name: product-validation
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 需求与验证
 description: 立项前的用户验证与 PRD 编写方法。覆盖三个基本问题、真实访谈、虚假信号识别、MVP 边界、PRD 五段结构、Out-of-Scope。当用户说“我想做…”“这个想法值不值得做”“帮我写立项文档/PRD”时使用。
 trigger:

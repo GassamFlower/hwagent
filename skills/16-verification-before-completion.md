@@ -1,6 +1,9 @@
 ---
 name: verification-before-completion
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 验收
 description: 宣布任何阶段、功能或修复完成之前的证据核对规则。覆盖功能、规则、安全、数据、接口、日志、临时代码清理七类验收项，逐项提交可检查的证据，没有证据的项按未验收处理并给出补救步骤。当 AI 准备说已完成、做好了、可以了，或用户问做完了吗、能用了吗时使用。
 trigger:

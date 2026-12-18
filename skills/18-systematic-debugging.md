@@ -1,6 +1,9 @@
 ---
 name: systematic-debugging
 version: 1.0
+verified_at: "未复验"
+model_baseline: "未标注"
+lifecycle: active
 category: 调试
 description: 出现 bug、报错或行为异常时的系统化调试规则。覆盖最小复现、证据收集、多个假设列出与逐个验证、根因定位到具体行或层、修复方案与影响范围说明、连续三轮修不好时的止损升级机制。当用户说帮我修一下、这里有问题、跑不起来，或改一处另一处出错时使用。核心原则是不要猜，先定位根因。
 trigger:
