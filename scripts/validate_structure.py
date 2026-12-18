@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REQUIRED = [
     "SKILL.md",
     "README.md",
+    "USAGE.md",
     "INDEX.md",
     "AGENTS.md",
     "manifest.json",

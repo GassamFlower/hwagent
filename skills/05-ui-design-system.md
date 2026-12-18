@@ -30,7 +30,7 @@ evidence:
 
 ## 参考库（按需加载）
 
-参考库位于 `E:\FiveTierProjectSystem\03-Active\UIUX-Reference`。先读 `AI-CONTEXT.md`，进入具体步骤后再打开对应页面。阶段对照索引已从知识库移除。
+参考库为本机 UIUX 参考库（路径因机器而异，需使用者自行配置）。先读 `AI-CONTEXT.md`，进入具体步骤后再打开对应页面。阶段对照索引已从知识库移除。
 
 | 步骤 | 参考库入口 | 取什么 |
 |---|---|---|

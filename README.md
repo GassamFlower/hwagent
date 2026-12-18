@@ -5,7 +5,7 @@
 
 > **AI 入口**：`SKILL.md` 是单一顶层 owner（发现面 + 快速路径 + 启动协议 + 执行定律）；本 README 是人读的入口手册。
 > 采用产品化结构后：顶层 Skill + `references/`（单一 owner 文档）+ `scripts/`（可校验脚本）+ `adapters/`（宿主适配）。
-> 能力索引见 `manifest.json`，真源导航见 `INDEX.md`。
+> 三轴用法（状态/形态/平台）见 `USAGE.md`；能力索引见 `manifest.json`，真源导航见 `INDEX.md`。
 
 ---
 
@@ -52,7 +52,7 @@ hwagent/
 ### 1. 把这套骨架交给对话层
 
 ```text
-读 E:\FiveTierProjectSystem\04-Assets\hwagent\README.md 和 INDEX.md，按里面的流程走。
+读仓库根目录的 README.md 和 INDEX.md，按里面的流程走。
 治理规则见 AGENTS.md，判断依据在 内功心法/。
 ```
 
@@ -169,8 +169,8 @@ hwagent/
 要让新项目里的 AI 直接读到方法论，把 skills 和工作台复制进业务项目根目录：
 
 ```powershell
-Copy-Item -Path "E:\FiveTierProjectSystem\04-Assets\hwagent\skills\*" -Destination ".\skills\" -Recurse
-Copy-Item "E:\FiveTierProjectSystem\04-Assets\hwagent\templates\PROJECT_STATUS.md" ".\PROJECT_STATUS.md"
+Copy-Item -Path "<知识库根目录>\skills\*" -Destination ".\skills\" -Recurse
+Copy-Item "<知识库根目录>\templates\PROJECT_STATUS.md" ".\PROJECT_STATUS.md"
 ```
 
 门禁卡留在骨架里查看，复制过去会冻结成旧版。IDE 入口文件只写一行引用宪法，不复制正文。18 个 skill 的索引见 `skills/README.md`，机器可读清单见 `manifest.json`。
